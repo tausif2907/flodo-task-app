@@ -1,10 +1,10 @@
-# 📋 Flodo — Task Management App
+#  Flodo — Task Management App
 
 A visually polished, feature-rich Task Management application built with **Flutter & Dart**, designed for the **Mobile Specialist (Track B)** track. The app features a sleek dark UI, local persistence, recurring tasks, drag-and-drop reordering, and robust state management.
 
 ---
 
-## 🚀 Setup Instructions
+##  Setup Instructions
 
 ### Prerequisites
 
@@ -16,7 +16,7 @@ A visually polished, feature-rich Task Management application built with **Flutt
 
 ```bash
 # 1. Clone the repository
-git clone <repository-url>
+git clone https://github.com/tausif2907/flodo-task-app.git
 cd flodo-task
 
 # 2. Install dependencies
@@ -43,9 +43,9 @@ flutter test
 
 ---
 
-## 📌 Track Selection
+##  Track Selection
 
-### ✅ Track B: The Mobile Specialist
+###  Track B: The Mobile Specialist
 
 | Requirement | Implementation |
 |---|---|
@@ -60,17 +60,17 @@ flutter test
 
 ---
 
-## 🎯 Stretch Goals Implemented
+##  Stretch Goals Implemented
 
 All **three** optional stretch goals have been implemented:
 
-### 1. 🔍 Debounced Autocomplete Search
+### 1.  Debounced Autocomplete Search
 - As the user types in the search bar, the task list **filters instantly** — but the underlying logic is **debounced by 300ms** using Dart's `Timer`, waiting until the user stops typing before triggering the filter.
 - Matching text within task titles is **visually highlighted** using a custom `HighlightedText` widget with amber-colored bold spans.
 - Search matches against both **title and description** fields.
 - The search clear (X) button properly resets both the query and the text field.
 
-### 2. ♻️ Recurring Tasks Logic
+### 2.  Recurring Tasks Logic
 - A **"Recurrence"** dropdown (Daily / Weekly) is available on the task creation and edit screens.
 - When a recurring task is marked as **"Done"**, the app automatically generates a duplicate task with:
   - Status reset to **"To-Do"**
@@ -79,7 +79,7 @@ All **three** optional stretch goals have been implemented:
   - No inherited "Blocked By" dependency (starts fresh)
 - The original task remains logged as completed in the database.
 
-### 3. 🔀 Persistent Drag-and-Drop
+### 3.  Persistent Drag-and-Drop
 - Users can **long-press and drag** tasks on the home screen to reorder their priority.
 - The custom order is saved to the database via a `sortOrder` field and **persists across app restarts**.
 - Drag-and-drop is **intelligently disabled** during search or filter operations to prevent order corruption.
@@ -87,7 +87,7 @@ All **three** optional stretch goals have been implemented:
 
 ---
 
-## 🏗️ Architecture Overview
+##  Architecture Overview
 
 ```
 lib/
@@ -109,7 +109,7 @@ lib/
 
 ---
 
-## ✨ Full Feature Checklist
+##  Full Feature Checklist
 
 ### Core Features
 - [x] Task CRUD (Create, Read, Update, Delete)
@@ -140,7 +140,7 @@ lib/
 
 ---
 
-## 🤖 AI Usage Report
+##  AI Usage Report
 
 AI tools were used as a **pair-programming assistant** throughout the development of this project. Here is a transparent breakdown of how AI was utilized:
 
@@ -162,6 +162,15 @@ AI was treated as a **code-generation and refactoring accelerator**, not a repla
 
 ---
 
-## 📄 License
+## Task App Preview
+<img width="1919" height="1012" alt="image" src="https://github.com/user-attachments/assets/2b93094e-928c-40dc-a5db-1c0296191c47" />
+&nbsp
+<img width="1917" height="994" alt="image" src="https://github.com/user-attachments/assets/6a1dc464-392d-46b5-b1d0-9394278395dc" />
+&nbsp
+<img width="1916" height="1013" alt="image" src="https://github.com/user-attachments/assets/a62db428-3f36-42f6-86fb-a94726c22a47" />
+
+---
+
+##  License
 
 This project was built as part of a coding assessment. All rights reserved.
